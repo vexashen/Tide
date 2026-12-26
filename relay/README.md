@@ -1,5 +1,7 @@
 # Personal Tide relay · experimental
 
+For the bundled single-server installation see [Tide Personal deployment](DEPLOY.md). The manual instructions below describe an alternative standalone gateway.
+
 This is a self-hosted gateway for one trusted operator. It does not provide anonymity. There is no shared service or key built into Tide. GitHub Pages serves the client only.
 
 ## Traffic and trust

@@ -1,5 +1,7 @@
 # Tide 2.0 beta
 
+**[Deploy Tide Personal on a dedicated Debian 13 VPS](relay/DEPLOY.md)** · Includes a relay-only client, TLS setup and a private access key. The server and domain are supplied by you.
+
 A touch-friendly WebTorrent client for iPad Safari. [Open Tide](https://vexashen.github.io/Tide/). The browser client is one HTML file with no build step.
 
 **Relay only is the default.** It blocks transfers until a [personal gateway and TURN server](relay/README.md) are configured. No shared relay is supplied. Choose **Direct** and accept the IP warning to use Tide without a server. This beta does not guarantee anonymity.
